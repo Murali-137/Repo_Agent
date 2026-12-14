@@ -1,0 +1,26 @@
+# Secrets (never commit real keys)
+.env
+.env.*
+!.env.example
+
+# Python / Backend runtime & cloned repo data
+Backend/data/
+Backend/myve/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Frontend dependencies & build outputs
+node_modules/
+Frontend/node_modules/
+Frontend/.output/
+Frontend/.tanstack/
+Frontend/.wrangler/
+Frontend/.nitro/
+Frontend/dist/
+Frontend/dist-ssr/
+
+# Tooling & OS files
+.lovable/
+*.log
+.DS_Store
